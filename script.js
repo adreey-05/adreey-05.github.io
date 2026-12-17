@@ -94,3 +94,52 @@ updateProgress();
   resize();
   draw();
 })();
+
+
+// Restored cursor glow and luminous pointer dot (desktop / trackpad).
+(() => {
+  const glow = document.getElementById('cursorGlow');
+  const dot = document.getElementById('cursorDot');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!glow || !dot || !finePointer || reduced) return;
+
+  let targetX = window.innerWidth / 2;
+  let targetY = window.innerHeight / 2;
+  let glowX = targetX, glowY = targetY;
+  let frame = 0;
+
+  window.addEventListener('pointermove', event => {
+    targetX = event.clientX;
+    targetY = event.clientY;
+    dot.style.left = `${targetX}px`;
+    dot.style.top = `${targetY}px`;
+  }, { passive: true });
+
+  function animateCursor() {
+    glowX += (targetX - glowX) * .12;
+    glowY += (targetY - glowY) * .12;
+    glow.style.left = `${glowX}px`;
+    glow.style.top = `${glowY}px`;
+    frame = requestAnimationFrame(animateCursor);
+  }
+  animateCursor();
+
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) cancelAnimationFrame(frame);
+    else animateCursor();
+  });
+
+  document.querySelectorAll('a, button, .career-card, .future-card, .evidence-card').forEach(el => {
+    el.addEventListener('pointerenter', () => {
+      glow.style.width = '370px';
+      glow.style.height = '370px';
+      dot.style.transform = 'translate(-50%,-50%) scale(1.8)';
+    });
+    el.addEventListener('pointerleave', () => {
+      glow.style.width = '300px';
+      glow.style.height = '300px';
+      dot.style.transform = 'translate(-50%,-50%) scale(1)';
+    });
+  });
+})();

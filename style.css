@@ -33,3 +33,25 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
 .hero:after{content:"";position:absolute;inset:4% -8% auto auto;width:58%;height:90%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse,rgba(110,85,190,.11),transparent 68%);filter:blur(25px)}
 .profile-card{box-shadow:0 25px 90px rgba(0,0,0,.42),0 0 40px rgba(133,112,255,.08)}
 @media(prefers-reduced-motion:reduce){body:before{animation:none}#galaxyCanvas{display:none}}
+
+
+/* Restored interactive cursor effects */
+.cursor-glow{
+  position:fixed;left:0;top:0;width:300px;height:300px;border-radius:50%;
+  pointer-events:none;z-index:80;opacity:0;
+  background:radial-gradient(circle,rgba(157,140,255,.16),rgba(105,217,208,.07) 34%,transparent 70%);
+  transform:translate(-50%,-50%);transition:opacity .25s ease;
+  mix-blend-mode:screen;
+}
+.cursor-dot{
+  position:fixed;left:0;top:0;width:6px;height:6px;border-radius:50%;
+  pointer-events:none;z-index:81;opacity:0;background:#b9f8f1;
+  box-shadow:0 0 10px 3px rgba(105,217,208,.55);
+  transform:translate(-50%,-50%);
+}
+@media(hover:hover) and (pointer:fine){
+  .cursor-glow,.cursor-dot{opacity:1}
+  body{cursor:default}
+  a,button{cursor:pointer}
+}
+@media(prefers-reduced-motion:reduce){.cursor-glow,.cursor-dot{display:none}}

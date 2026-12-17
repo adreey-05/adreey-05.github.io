@@ -23,3 +23,6 @@ Replace every `[placeholder]` with accurate personal information and researched 
 
 ## Galaxy effects
 This version adds a lightweight animated starfield, twinkling stars, occasional shooting stars and a softly drifting nebula glow. It respects the visitor's reduced-motion accessibility preference.
+
+## Cursor effects restored
+A soft purple/cyan cursor halo follows the pointer with a small luminous dot. The halo expands slightly over links, buttons and interactive cards. Cursor effects are automatically disabled on touch devices and when reduced motion is preferred.
