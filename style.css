@@ -57,17 +57,53 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
 @media(prefers-reduced-motion:reduce){.cursor-glow,.cursor-dot{display:none}}
 
 
-/* Cursor-reactive typography: letters gently scatter away from the pointer */
-.cursor-letter{
-  display:inline-block;
-  position:relative;
-  white-space:pre;
-  transition:transform .18s cubic-bezier(.2,.75,.25,1),text-shadow .18s ease;
-  will-change:transform;
+
+/* Simple card pop-up on hover — text stays completely still */
+@media (hover:hover) and (pointer:fine) {
+  .about-main,
+  .info-card,
+  .career-card,
+  .future-card,
+  .evidence-card,
+  .timeline-card,
+  .reflection-panel,
+  .references-box,
+  .profile-card {
+    transform-origin:center;
+    transition: transform .28s cubic-bezier(.2,.8,.2,1),
+                box-shadow .28s ease,
+                border-color .28s ease,
+                background-color .28s ease;
+  }
+
+  .about-main:hover,
+  .info-card:hover,
+  .career-card:hover,
+  .future-card:hover,
+  .evidence-card:hover,
+  .timeline-card:hover,
+  .reflection-panel:hover,
+  .references-box:hover,
+  .profile-card:hover {
+    transform: translateY(-9px) scale(1.025);
+    border-color: rgba(157,140,255,.72);
+    box-shadow: 0 22px 55px rgba(0,0,0,.34),
+                0 0 24px rgba(157,140,255,.16),
+                0 0 38px rgba(105,217,208,.07);
+  }
+
+  .career-card:hover .career-symbol,
+  .future-card:hover .future-icon,
+  .evidence-card:hover .evidence-icon,
+  .info-card:hover .info-icon {
+    transform: translateY(-2px) scale(1.08);
+    transition: transform .28s ease;
+  }
 }
-.cursor-letter.letter-active{
-  text-shadow:0 0 9px rgba(153,137,255,.7),0 0 16px rgba(105,217,208,.28);
-}
-@media(prefers-reduced-motion:reduce){
-  .cursor-letter{transition:none!important;transform:none!important}
+
+@media (prefers-reduced-motion:reduce) {
+  .about-main,.info-card,.career-card,.future-card,.evidence-card,
+  .timeline-card,.reflection-panel,.references-box,.profile-card {
+    transition:none!important;
+  }
 }

@@ -29,3 +29,6 @@ A soft purple/cyan cursor halo follows the pointer with a small luminous dot. Th
 
 ## Cursor-reactive typography
 On desktop, letters in headings, navigation, buttons and selected labels gently shift away from the mouse pointer and glow briefly when approached. The effect is disabled on touch devices and for visitors who prefer reduced motion.
+
+## Card hover interaction
+Text inside cards remains stationary. On desktop, hovering over a content card makes the whole card gently rise and enlarge with a soft purple/cyan glow. The individual-letter cursor movement has been removed.
