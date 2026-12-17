@@ -1,0 +1,22 @@
+# CSA30203 Individual E-Portfolio
+
+A responsive static portfolio website designed for GitHub Pages.
+
+## Files
+- `index.html` — all portfolio sections and content
+- `style.css` — responsive dark/light theme and layout
+- `script.js` — mobile navigation and reading progress bar
+
+## Preview locally
+Open `index.html` in a web browser.
+
+## Publish with GitHub Pages
+1. Create a new GitHub repository. A repository named `yourusername.github.io` publishes at `https://yourusername.github.io/`.
+2. Upload `index.html`, `style.css`, and `script.js` to the repository root.
+3. If using a normal repository name, open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select the `main` branch and `/ (root)`, then save.
+6. Wait for GitHub Pages to publish the site.
+
+## Before submission
+Replace every `[placeholder]` with accurate personal information and researched content. Add real supporting evidence and references. Do not claim qualifications or experience you do not have.
