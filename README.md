@@ -21,5 +21,5 @@ Open `index.html` in a web browser.
 ## Before submission
 Replace every `[placeholder]` with accurate personal information and researched content. Add real supporting evidence and references. Do not claim qualifications or experience you do not have.
 
-## Interactive effects
-Subtle animated particle network, scroll-reveal sections, active navigation, cursor glow, hover lift and gentle desktop card tilt. Motion respects reduced-motion accessibility preferences.
+## Galaxy effects
+This version adds a lightweight animated starfield, twinkling stars, occasional shooting stars and a softly drifting nebula glow. It respects the visitor's reduced-motion accessibility preference.
