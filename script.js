@@ -143,3 +143,83 @@ updateProgress();
     });
   });
 })();
+
+
+// Text interaction: nearby letters gently move away from the pointer.
+(() => {
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!finePointer || reduced) return;
+
+  const selectors = [
+    '.hero h1', '.section-heading h2', 'h3', '.nav-links a',
+    '.header-cta', '.button', '.text-link', '.profile-name',
+    '.profile-role', '.eyebrow', '.career-number', '.future-index'
+  ].join(',');
+
+  const targets = [...document.querySelectorAll(selectors)];
+  const letters = [];
+
+  // Wrap text characters without changing the original wording or markup.
+  targets.forEach(el => {
+    if (el.dataset.textMotionReady) return;
+    el.dataset.textMotionReady = 'true';
+
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    while (walker.nextNode()) {
+      if (walker.currentNode.nodeValue.trim()) nodes.push(walker.currentNode);
+    }
+
+    nodes.forEach(node => {
+      const fragment = document.createDocumentFragment();
+      [...node.nodeValue].forEach(char => {
+        const span = document.createElement('span');
+        span.className = 'cursor-letter';
+        span.textContent = char;
+        if (char === ' ') span.classList.add('letter-space');
+        fragment.appendChild(span);
+        letters.push(span);
+      });
+      node.parentNode.replaceChild(fragment, node);
+    });
+  });
+
+  let pointerX = -1000, pointerY = -1000, raf = 0;
+  const radius = 72;
+
+  function updateLetters() {
+    letters.forEach(letter => {
+      const rect = letter.getBoundingClientRect();
+      const cx = rect.left + rect.width / 2;
+      const cy = rect.top + rect.height / 2;
+      const dx = cx - pointerX;
+      const dy = cy - pointerY;
+      const distance = Math.hypot(dx, dy);
+
+      if (distance < radius && distance > 0) {
+        const strength = (1 - distance / radius) * 7;
+        const x = (dx / distance) * strength;
+        const y = (dy / distance) * strength;
+        letter.style.transform = `translate(${x}px, ${y}px)`;
+        letter.classList.add('letter-active');
+      } else {
+        letter.style.transform = '';
+        letter.classList.remove('letter-active');
+      }
+    });
+    raf = 0;
+  }
+
+  window.addEventListener('pointermove', event => {
+    pointerX = event.clientX;
+    pointerY = event.clientY;
+    if (!raf) raf = requestAnimationFrame(updateLetters);
+  }, { passive: true });
+
+  window.addEventListener('pointerleave', () => {
+    pointerX = -1000;
+    pointerY = -1000;
+    if (!raf) raf = requestAnimationFrame(updateLetters);
+  });
+})();

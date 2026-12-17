@@ -55,3 +55,19 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
   a,button{cursor:pointer}
 }
 @media(prefers-reduced-motion:reduce){.cursor-glow,.cursor-dot{display:none}}
+
+
+/* Cursor-reactive typography: letters gently scatter away from the pointer */
+.cursor-letter{
+  display:inline-block;
+  position:relative;
+  white-space:pre;
+  transition:transform .18s cubic-bezier(.2,.75,.25,1),text-shadow .18s ease;
+  will-change:transform;
+}
+.cursor-letter.letter-active{
+  text-shadow:0 0 9px rgba(153,137,255,.7),0 0 16px rgba(105,217,208,.28);
+}
+@media(prefers-reduced-motion:reduce){
+  .cursor-letter{transition:none!important;transform:none!important}
+}

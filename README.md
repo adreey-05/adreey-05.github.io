@@ -26,3 +26,6 @@ This version adds a lightweight animated starfield, twinkling stars, occasional 
 
 ## Cursor effects restored
 A soft purple/cyan cursor halo follows the pointer with a small luminous dot. The halo expands slightly over links, buttons and interactive cards. Cursor effects are automatically disabled on touch devices and when reduced motion is preferred.
+
+## Cursor-reactive typography
+On desktop, letters in headings, navigation, buttons and selected labels gently shift away from the mouse pointer and glow briefly when approached. The effect is disabled on touch devices and for visitors who prefer reduced motion.
