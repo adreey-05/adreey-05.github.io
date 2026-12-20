@@ -35,3 +35,6 @@ Text inside cards remains stationary. On desktop, hovering over a content card m
 
 ## Profile photo and LinkedIn
 The profile card uses `assets/adam-profile.webp`. The contact section includes a QR code at `assets/linkedin-qr.png` that opens the supplied LinkedIn profile, plus a direct profile link. Keep the `assets` folder in the repository root when uploading.
+
+## Career pathway section
+The career exploration section now presents Software Engineering, Artificial Intelligence & Machine Learning, and UI/UX & Product Development. Each card covers responsibilities, technical skills, professional skills, qualifications, industries and career progression. All three cards use the same border treatment.
