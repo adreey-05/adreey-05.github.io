@@ -47,3 +47,8 @@ The top-left brand now displays matric number `083038` inside the purple mark an
 
 ## Simplified portfolio structure and header
 The About, My Direction and Future sections have been removed from the page. The five navigation destinations are Career Exploration, Skills, Plan, Evidence and Reflection. The header now shows ADAM ADREEY followed by matric number 083038 in a teal pill.
+
+## Final layout refinements
+- Lifted the homepage hero content slightly for a tighter first-screen layout.
+- Reordered the full Evidence section before Reflection to match the navigation order.
+- Removed numeric prefixes from section eyebrow labels.
