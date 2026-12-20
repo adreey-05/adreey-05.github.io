@@ -196,3 +196,31 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
 @media (min-width: 769px) {
   .hero { padding-top: 65px; }
 }
+
+
+/* Homepage: raise and slightly compact the profile card so it is visible
+   within the first viewport on desktop. */
+@media (min-width: 1051px) {
+  .hero {
+    padding-top: 28px !important;
+    padding-bottom: 45px;
+  }
+  .hero-grid {
+    align-items: start;
+  }
+  .hero-visual {
+    min-height: 0;
+    padding-top: 4px;
+  }
+  .hero-visual .profile-card {
+    transform: scale(.90);
+    transform-origin: top center;
+  }
+}
+
+/* Purple matric-number pill, matching the portfolio's violet accent. */
+.brand-mark {
+  background: linear-gradient(135deg, #a78bfa, #c4b5fd) !important;
+  color: #21163d !important;
+  box-shadow: 0 0 18px rgba(167, 139, 250, .24) !important;
+}
