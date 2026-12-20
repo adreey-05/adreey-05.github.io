@@ -441,3 +441,144 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
   border-color: rgba(167,139,250,.65) !important;
   box-shadow: 0 18px 48px rgba(95,76,170,.18);
 }
+
+
+/* === FINAL COSMIC SECTION PASS ===
+   Strongly override the old light card styles in Plan and Evidence. */
+section#plan,
+section#evidence {
+  position: relative !important;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 82% 20%, rgba(115, 86, 205, .16), transparent 42%),
+    radial-gradient(ellipse at 12% 82%, rgba(54, 151, 157, .10), transparent 40%),
+    #090d18 !important;
+  color: #edf0f7 !important;
+}
+section#plan .section-heading h2,
+section#evidence .section-heading h2 {
+  color: #f2f3f8 !important;
+}
+section#plan .section-heading .muted-heading,
+section#evidence .section-heading .muted-heading {
+  color: #aaa2c8 !important;
+}
+section#plan .section-intro,
+section#evidence .section-intro {
+  color: #aeb8c8 !important;
+}
+section#plan .timeline-card,
+section#evidence .evidence-card,
+section#evidence .references-box {
+  background: linear-gradient(145deg, rgba(25, 34, 51, .98), rgba(14, 21, 34, .99)) !important;
+  background-color: #151e2d !important;
+  color: #edf0f7 !important;
+  border: 1px solid rgba(167, 139, 250, .34) !important;
+  box-shadow: 0 16px 42px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.035) !important;
+  backdrop-filter: blur(8px);
+}
+section#plan .timeline-card h3,
+section#evidence .evidence-card h3,
+section#evidence .references-box h3 {
+  color: #f4f5fb !important;
+  opacity: 1 !important;
+}
+section#plan .timeline-card p,
+section#evidence .evidence-card p,
+section#evidence .references-box p,
+section#evidence .references-box li {
+  color: #b8c1cf !important;
+  opacity: 1 !important;
+}
+section#plan .timeline-proof {
+  border-top: 1px solid rgba(210,220,238,.16) !important;
+  color: #b8c1cf !important;
+}
+section#plan .timeline-proof b,
+section#plan .time-label,
+section#plan .timeline-time,
+section#evidence .evidence-status {
+  color: #b9a9ff !important;
+}
+section#plan .timeline:before {
+  background: rgba(177, 164, 255, .38) !important;
+}
+section#plan .timeline-dot {
+  background: #a78bfa !important;
+  border-color: #30284e !important;
+  box-shadow: 0 0 15px rgba(167,139,250,.7) !important;
+}
+section#evidence .evidence-icon {
+  color: #b5a4ff !important;
+}
+section#plan .timeline-card:hover,
+section#evidence .evidence-card:hover,
+section#evidence .references-box:hover {
+  border-color: rgba(184, 166, 255, .82) !important;
+  box-shadow: 0 20px 48px rgba(0,0,0,.36), 0 0 25px rgba(139,116,255,.17) !important;
+}
+
+/* Planetary atmosphere in every content section, not only the hero.
+   The star canvas remains fixed behind the full page. */
+main > section:not(.hero):not(.contact-section) {
+  position: relative;
+  isolation: isolate;
+}
+main > section:not(.hero):not(.contact-section)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: clamp(170px, 23vw, 310px);
+  aspect-ratio: 1;
+  right: clamp(3%, 9vw, 13%);
+  top: 12%;
+  border-radius: 50%;
+  opacity: .30;
+  background:
+    radial-gradient(circle at 34% 30%, rgba(211,198,255,.30), transparent 4%),
+    radial-gradient(circle at 38% 34%, rgba(143,119,255,.25), rgba(69,57,119,.16) 38%, rgba(24,33,58,.04) 68%, transparent 72%);
+  box-shadow: 0 0 45px rgba(116,91,204,.10), inset -18px -12px 35px rgba(0,0,0,.24);
+}
+main > section:not(.hero):not(.contact-section)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: clamp(210px, 27vw, 360px);
+  height: clamp(70px, 9vw, 112px);
+  right: clamp(1%, 7vw, 11%);
+  top: calc(12% + clamp(45px, 7vw, 95px));
+  border: 1px solid rgba(174,155,255,.16);
+  border-radius: 50%;
+  transform: rotate(-22deg);
+  opacity: .45;
+}
+main > section:nth-of-type(even)::before {
+  right: auto;
+  left: clamp(2%, 8vw, 12%);
+  top: 25%;
+  opacity: .22;
+}
+main > section:nth-of-type(even)::after {
+  right: auto;
+  left: clamp(1%, 6vw, 10%);
+  top: calc(25% + clamp(45px, 7vw, 95px));
+  transform: rotate(18deg);
+  opacity: .32;
+}
+@media (max-width: 760px) {
+  main > section:not(.hero):not(.contact-section)::before {
+    width: 155px;
+    right: 2%;
+    top: 8%;
+    opacity: .18;
+  }
+  main > section:not(.hero):not(.contact-section)::after {
+    width: 180px;
+    height: 54px;
+    right: 0;
+    top: 12%;
+    opacity: .24;
+  }
+}
