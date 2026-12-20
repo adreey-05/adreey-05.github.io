@@ -31,3 +31,7 @@ Open `index.html` in a browser.
 8. Supporting Evidence and References
 
 Selected pathway: **Software Engineer**, with a focus on secure application development. Review the content and ensure it reflects your own understanding before submission.
+
+
+## Evidence assets
+The Evidence section includes BusGo project screenshots, G-Halal Touch dashboard and Laravel Blade/PHP coding screenshots, and the Microsoft Excel Workshop certificate (PDF and preview). Keep the `assets/` folder alongside `index.html` when publishing to GitHub Pages.

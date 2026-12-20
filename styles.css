@@ -60,3 +60,20 @@ nav{display:flex;gap:clamp(8px,1.25vw,18px)}nav a,.contact-link{font-size:10px;c
   color: #9aa7bb;
   font-size: 11px;
 }
+
+
+/* Evidence cards: visual proof for projects and certification */
+.evidence-grid .evidence-item{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.evidence-grid .evidence-item p{min-height:76px;line-height:1.65}
+.evidence-image-link{display:block;width:100%;margin-top:9px;overflow:hidden;border:1px solid rgba(154,174,202,.2);border-radius:8px;background:#0d1523}
+.evidence-thumb{display:block;width:100%;height:142px;object-fit:cover;transition:transform .25s}
+.evidence-image-link:hover .evidence-thumb{transform:scale(1.035)}
+.evidence-thumb.certificate-thumb{height:172px;object-fit:contain;background:#fff}
+.evidence-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.evidence-actions a{font-size:10px;font-weight:700;color:#c5b6ff;text-decoration:none}
+.evidence-actions a:hover{text-decoration:underline}
+.evidence-caption{display:block;margin-top:9px;color:#91a0b5;font-size:9px;line-height:1.5}
+.evidence-gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.evidence-gallery .evidence-thumb{height:112px}
+.evidence-grid .linkedin-evidence{display:flex;flex-direction:column;align-items:flex-start}
+@media(max-width:900px){.evidence-grid .evidence-item p{min-height:0}}
