@@ -48,10 +48,10 @@ updateProgress();
   }
 
   function addMeteor() {
-    if (meteors.length < 2 && Math.random() < .012) {
+    if (meteors.length < 3 && Math.random() < .035) {
       const startX = Math.random() * w * .9 + w * .05;
       const startY = Math.random() * h * .35;
-      meteors.push({x:startX,y:startY,vx:-4-Math.random()*3,vy:2+Math.random()*2,life:0,max:34+Math.random()*18});
+      meteors.push({x:startX,y:startY,vx:-4-Math.random()*3,vy:2+Math.random()*2,life:0,max:42+Math.random()*22});
     }
   }
 
@@ -71,15 +71,15 @@ updateProgress();
     meteors.forEach(m => {
       m.x += m.vx; m.y += m.vy; m.life++;
       const fade = 1 - m.life / m.max;
-      const tail = 70;
+      const tail = 95;
       const gradient = ctx.createLinearGradient(m.x, m.y, m.x - m.vx * tail / 5, m.y - m.vy * tail / 5);
-      gradient.addColorStop(0, `rgba(207,224,255,${fade * .8})`);
+      gradient.addColorStop(0, `rgba(225,232,255,${fade})`);
       gradient.addColorStop(1, 'rgba(143,119,255,0)');
       ctx.beginPath();
       ctx.moveTo(m.x, m.y);
       ctx.lineTo(m.x - m.vx * tail / 5, m.y - m.vy * tail / 5);
       ctx.strokeStyle = gradient;
-      ctx.lineWidth = 1.4;
+      ctx.lineWidth = 1.8;
       ctx.stroke();
     });
 

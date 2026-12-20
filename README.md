@@ -56,3 +56,8 @@ The About, My Direction and Future sections have been removed from the page. The
 ## Homepage profile and header color refinement
 - Raised the desktop hero layout and reduced the profile card slightly so the complete card is more likely to fit in the first viewport.
 - Changed the matric-number pill from turquoise to a violet/purple gradient.
+
+## Homepage refinements
+- Reduced the desktop hero heading size and tightened spacing so the introduction and Explore button are more visible.
+- Vertically centred the profile card alongside the hero text rather than pinning it near the top.
+- Increased shooting-star frequency and visibility in the existing animated galaxy canvas.
