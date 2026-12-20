@@ -191,46 +191,138 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
   box-shadow:0 0 18px rgba(75,211,207,.20);
 }
 
-
-/* Slightly lift homepage content so more of the opening view is visible */
-@media (min-width: 769px) {
-  .hero { padding-top: 65px; }
+/* HERO RESET — restore a balanced, readable two-column opening layout. */
+.hero {
+  min-height: 0 !important;
+  padding-top: 54px !important;
+  padding-bottom: 76px !important;
+  position: relative;
+  isolation: isolate;
+}
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(340px, .92fr);
+  align-items: center !important;
+  gap: clamp(34px, 5vw, 76px) !important;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.hero-copy { min-width: 0; }
+.hero-kicker { margin-top: 28px !important; }
+.hero h1 {
+  font-size: clamp(42px, 4.5vw, 64px) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -2.6px !important;
+  overflow-wrap: normal;
+}
+.hero-description {
+  max-width: 650px;
+  margin-top: 22px !important;
+  font-size: 14px !important;
+  line-height: 1.75 !important;
+}
+.hero-visual {
+  min-height: 480px !important;
+  display: grid !important;
+  place-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.hero-visual .profile-card {
+  width: min(340px, 88%) !important;
+  transform: none !important;
+  margin: 0 auto;
+}
+.hero-actions, .hero-meta, .scroll-note,
+.scroll-cue, .scroll-hint, .scroll-indicator {
+  display: none !important;
+}
+.cosmic-decor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+.cosmic-planet-one {
+  width: 170px;
+  height: 170px;
+  left: 4%;
+  top: 58%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 28%, rgba(255,255,255,.48), transparent 5%),
+    radial-gradient(circle at 35% 30%, #b6a2f4 0%, #6956ad 28%, #302b62 62%, #15182e 100%);
+  box-shadow: inset -22px -16px 35px rgba(0,0,0,.55),
+              0 0 42px rgba(143,116,255,.18);
+  opacity: .55;
+  transform: rotate(-18deg);
+}
+.cosmic-planet-one::after {
+  content: "";
+  position: absolute;
+  width: 230px;
+  height: 62px;
+  left: -30px;
+  top: 55px;
+  border: 2px solid rgba(174,160,255,.55);
+  border-left-color: rgba(174,160,255,.12);
+  border-right-color: rgba(174,160,255,.12);
+  border-radius: 50%;
+  transform: rotate(-22deg);
+  box-shadow: 0 0 12px rgba(160,140,255,.12);
+}
+.cosmic-planet-two {
+  width: 78px;
+  height: 78px;
+  right: 7%;
+  top: 18%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 28%, #c5f7f0, #4b9eaa 30%, #233b62 72%, #11182b);
+  box-shadow: inset -12px -10px 20px rgba(0,0,0,.55), 0 0 30px rgba(93,210,213,.22);
+  opacity: .72;
+  animation: planetFloat 11s ease-in-out infinite alternate;
+}
+.cosmic-sun {
+  width: 116px;
+  height: 116px;
+  right: 33%;
+  bottom: 8%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff4cb 0%, #ffd58c 9%, #f3a5ad 35%, rgba(151,106,224,.22) 68%, transparent 74%);
+  filter: blur(1px);
+  opacity: .36;
+  box-shadow: 0 0 48px 20px rgba(239,166,181,.13), 0 0 110px 45px rgba(142,111,226,.10);
+  animation: sunPulse 7s ease-in-out infinite alternate;
+}
+@keyframes planetFloat {
+  from { transform: translate3d(0,0,0) rotate(-8deg); }
+  to { transform: translate3d(-12px,14px,0) rotate(8deg); }
+}
+@keyframes sunPulse {
+  from { opacity: .24; transform: scale(.94); }
+  to { opacity: .42; transform: scale(1.06); }
+}
+@media (max-width: 900px) {
+  .hero { padding-top: 38px !important; }
+  .hero-grid { grid-template-columns: 1fr; gap: 26px !important; }
+  .hero-copy { max-width: 760px; }
+  .hero-visual { min-height: 420px !important; }
+  .cosmic-planet-one { width: 105px; height: 105px; left: -25px; top: 72%; }
+  .cosmic-planet-one::after { width: 145px; height: 40px; top: 33px; left: -20px; }
+  .cosmic-planet-two { width: 54px; height: 54px; right: 5%; top: 8%; }
+}
+@media (max-width: 520px) {
+  .hero { padding-top: 28px !important; padding-bottom: 48px !important; }
+  .hero h1 { font-size: clamp(36px, 10vw, 48px) !important; letter-spacing: -1.8px !important; }
+  .hero-description { font-size: 13px !important; }
+  .hero-visual { min-height: 380px !important; }
+  .hero-visual .profile-card { width: min(320px, 92%) !important; }
+  .cosmic-sun { right: 8%; bottom: 4%; }
 }
 
-
-/* Homepage: raise and slightly compact the profile card so it is visible
-   within the first viewport on desktop. */
-@media (min-width: 1051px) {
-  .hero {
-    padding-top: 28px !important;
-    padding-bottom: 45px;
-  }
-  .hero-grid {
-    align-items: start;
-  }
-  .hero-visual {
-    min-height: 0;
-    padding-top: 4px;
-  }
-  .hero-visual .profile-card {
-    transform: scale(.90);
-    transform-origin: top center;
-  }
-}
-
-/* Purple matric-number pill, matching the portfolio's violet accent. */
 .brand-mark {
   background: linear-gradient(135deg, #a78bfa, #c4b5fd) !important;
   color: #21163d !important;
-  box-shadow: 0 0 18px rgba(167, 139, 250, .24) !important;
-}
-
-
-/* Hero cleanup: remove the CTA row, statistics and scroll prompt. */
-.hero-actions,
-.hero-meta,
-.scroll-cue,
-.scroll-hint,
-.scroll-indicator {
-  display: none !important;
+  box-shadow: 0 0 18px rgba(167,139,250,.24) !important;
 }

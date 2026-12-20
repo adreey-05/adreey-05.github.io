@@ -63,3 +63,8 @@ The About, My Direction and Future sections have been removed from the page. The
 - Increased shooting-star frequency and visibility in the existing animated galaxy canvas.
 
 - Removed the homepage Explore Portfolio / Discover my career interests links, the three portfolio statistics, and any scroll prompt.
+
+## Cosmic homepage layout repair
+- Rebuilt the hero markup to remove leftover statistic fragments and the scroll prompt.
+- Restored a balanced two-column hero with a centred profile card and responsive typography.
+- Added decorative ringed planets and a glowing sun while retaining the animated galaxy canvas and shooting stars.
