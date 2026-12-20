@@ -21,3 +21,42 @@ nav{display:flex;gap:clamp(8px,1.25vw,18px)}nav a,.contact-link{font-size:10px;c
 @media(max-width:1120px){nav{gap:8px}nav a{font-size:9px}.section{padding-left:7vw;padding-right:7vw}.hero{padding-left:7vw;padding-right:7vw}}
 @media(max-width:900px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:#0d1523;padding:15px 6vw;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{font-size:12px;padding:4px 0}#toggle{display:block;margin-left:auto}.contact-link{display:none}.hero{grid-template-columns:1fr}.profile{max-width:470px}.careers{grid-template-columns:1fr 1fr}.career:last-child{grid-column:1/-1}.evidence-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:650px){.hero{padding:65px 6vw}.hero h1{font-size:47px;letter-spacing:-2px}.stats{gap:23px}.section{padding:68px 6vw}.heading{display:block}.heading>p{margin-top:14px}.two,.selected,.future-grid{grid-template-columns:1fr}.careers{grid-template-columns:1fr}.career:last-child{grid-column:auto}.career>p{min-height:0}.timeline:before{left:5px}.timeline article{grid-template-columns:13px 1fr;gap:12px}.timeline time{grid-column:2;text-align:left;padding:0}.timeline article>i{grid-column:1;grid-row:1/3;margin:3px auto}.milestone{grid-column:2}.reflection{grid-template-columns:1fr;padding:22px}.reflection>span{font-size:55px}.evidence-grid{grid-template-columns:1fr}.evidence-grid p{min-height:0}.profile dl{grid-template-columns:1fr 1.3fr}footer{flex-direction:column}}
+
+
+/* Profile photo and LinkedIn QR assets */
+.profile .avatar {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 28%;
+  margin: 18px 0;
+  border-radius: 9px;
+  border: 1px solid rgba(169,154,255,.35);
+  background: #131e30;
+  color: transparent;
+}
+.linkedin-evidence .linkedin-link {
+  display: inline-block;
+  margin: 4px 0 12px;
+  color: #c5b6ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.linkedin-evidence .linkedin-link:hover { text-decoration: underline; }
+.linkedin-evidence .linkedin-qr {
+  display: block;
+  width: 132px;
+  height: 132px;
+  object-fit: contain;
+  padding: 8px;
+  background: #fff;
+  border-radius: 8px;
+  margin-top: 4px;
+}
+.linkedin-evidence small {
+  display: block;
+  margin-top: 8px;
+  color: #9aa7bb;
+  font-size: 11px;
+}
