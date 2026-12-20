@@ -703,3 +703,30 @@ main > section:nth-of-type(even)::after {
   .selection-grid,.rubric-section .future-grid { grid-template-columns:1fr; }
   .selection-status { grid-template-columns:1fr; }
 }
+
+
+/* ===== Latest rubric content refinements ===== */
+#background .background-panels,#selected .selected-explanation{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:18px}
+#background .background-panel,#selected .selected-panel{padding:25px 28px;border:1px solid rgba(218,93,239,.62);border-left:4px solid #d94ce0;border-radius:12px;background:linear-gradient(120deg,rgba(52,24,91,.96),rgba(31,18,62,.96));box-shadow:0 0 22px rgba(207,66,229,.12),inset 0 0 24px rgba(136,76,255,.07)}
+#background .background-panel-secondary,#selected .selected-panel-secondary{background:linear-gradient(120deg,rgba(30,17,58,.96),rgba(18,15,43,.97));border-color:rgba(157,100,237,.48);border-left-color:#d94ce0}
+#background .background-panel h3,#selected .selected-panel h3{font:600 21px 'Space Grotesk';color:#f4f0ff;margin:8px 0 10px}
+#background .background-panel p,#selected .selected-panel p{color:#e2dced;font-size:13px;line-height:1.85;margin:8px 0}
+#background .background-panel .tiny-label,#selected .selected-panel .tiny-label{color:#df9cff}
+#exploration .career-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#exploration .career-card{min-width:0}
+#exploration .career-summary{color:#aeb8c8;font-size:11px;min-height:74px}
+#exploration .career-card h3{min-height:48px}
+#exploration .career-fields{gap:13px}
+#exploration .career-fields b{line-height:1.65}
+#exploration .career-fields span{color:#c19aff}
+#exploration .section-footnote{color:#9da8b8}
+#future .future-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#future .future-card{background:linear-gradient(145deg,rgba(25,34,51,.98),rgba(14,21,34,.99))!important;border:1px solid rgba(167,139,250,.34)!important;color:#edf0f7!important}
+#future .future-card h3{color:#f4f5fb!important}
+#future .future-card p{color:#bac4d2!important;min-height:0;line-height:1.7}
+#future .future-card .impact{border-top-color:rgba(220,225,240,.15);margin-top:13px}
+#future .future-card .impact span{color:#c0a5ff!important;line-height:1.5}
+#future .future-card .impact b{color:#d6dce6!important;line-height:1.7}
+#future .future-note{background:rgba(167,139,250,.10)!important;border:1px solid rgba(167,139,250,.24);color:#d3d8e4!important}
+@media(max-width:1000px){#exploration .career-grid{grid-template-columns:1fr 1fr}#exploration .career-card:last-child{grid-column:1/-1}}
+@media(max-width:760px){#exploration .career-grid,#future .future-grid{grid-template-columns:1fr}#exploration .career-card:last-child{grid-column:auto}#exploration .career-card h3,#exploration .career-summary{min-height:0}#background .background-panel,#selected .selected-panel{padding:20px}}

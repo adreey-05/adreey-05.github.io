@@ -5,7 +5,10 @@ Adam Adreey bin Aman — 083038
 ## Rubric-aligned navigation
 1. Background
 2. Career Exploration
-3. Selected Career
+   - Software Engineering
+   - Web Development
+   - Software Development
+3. Selected Career — Software Engineering
 4. Future Prospects
 5. Skills & Gaps
 6. Development Plan
@@ -14,10 +17,10 @@ Adam Adreey bin Aman — 083038
 
 ## Files
 - `index.html` — portfolio structure and content
-- `style.css` — responsive design, galaxy effects and interactive visual styling
-- `script.js` — mobile navigation, reading progress, galaxy/meteor animation and cursor effects
+- `style.css` — responsive styling, purple panels and galaxy effects
+- `script.js` — navigation, reading progress and visual effects
 - `assets/adam-profile.webp` — profile photograph
 - `assets/linkedin-qr.png` — LinkedIn QR code
 
 ## Publish
-Upload the contents of this folder to the root of the GitHub Pages repository and commit the changes.
+Upload the contents of this folder to the root of your GitHub Pages repository and commit the changes.
