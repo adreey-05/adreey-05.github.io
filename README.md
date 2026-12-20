@@ -44,3 +44,6 @@ The top navigation contains exactly five links: Career Exploration, Skills, Plan
 
 ## Header branding
 The top-left brand now displays matric number `083038` inside the purple mark and `ADAM ADREEY` beside it.
+
+## Simplified portfolio structure and header
+The About, My Direction and Future sections have been removed from the page. The five navigation destinations are Career Exploration, Skills, Plan, Evidence and Reflection. The header now shows ADAM ADREEY followed by matric number 083038 in a teal pill.
