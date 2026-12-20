@@ -730,3 +730,74 @@ main > section:nth-of-type(even)::after {
 #future .future-note{background:rgba(167,139,250,.10)!important;border:1px solid rgba(167,139,250,.24);color:#d3d8e4!important}
 @media(max-width:1000px){#exploration .career-grid{grid-template-columns:1fr 1fr}#exploration .career-card:last-child{grid-column:1/-1}}
 @media(max-width:760px){#exploration .career-grid,#future .future-grid{grid-template-columns:1fr}#exploration .career-card:last-child{grid-column:auto}#exploration .career-card h3,#exploration .career-summary{min-height:0}#background .background-panel,#selected .selected-panel{padding:20px}}
+
+
+/* ===== Visual correction: restore galaxy, purple/teal palette and card lift ===== */
+
+/* Keep the animated star canvas above the body background but behind all page content. */
+#galaxyCanvas {
+  z-index: 0 !important;
+  opacity: .92 !important;
+}
+.site-header, main, .footer, .contact-section {
+  position: relative;
+  z-index: 1;
+}
+.progress-track { z-index: 100 !important; }
+.cursor-glow { z-index: 80 !important; }
+.cursor-dot { z-index: 81 !important; }
+
+/* Background panels should use the site's established violet/blue and teal accents,
+   not the temporary pink/magenta override. */
+#background .background-panel,
+#selected .selected-panel {
+  border: 1px solid rgba(157,140,255,.38) !important;
+  border-left: 4px solid #9b8cff !important;
+  background: linear-gradient(125deg, rgba(31,38,62,.97), rgba(16,24,39,.98)) !important;
+  box-shadow: 0 16px 42px rgba(0,0,0,.28), 0 0 24px rgba(133,112,255,.09) !important;
+}
+#background .background-panel-secondary,
+#selected .selected-panel-secondary {
+  border-color: rgba(105,217,208,.24) !important;
+  border-left-color: #69d9d0 !important;
+  background: linear-gradient(125deg, rgba(20,34,48,.97), rgba(15,23,37,.98)) !important;
+}
+#background .background-panel .tiny-label,
+#selected .selected-panel .tiny-label,
+#exploration .career-fields span {
+  color: #9b8cff !important;
+}
+#background .background-panel h3,
+#selected .selected-panel h3 { color:#f3f5f8 !important; }
+#background .background-panel p,
+#selected .selected-panel p { color:#c0c8d4 !important; }
+
+/* Restore the raised/hover interaction on the newly introduced panels too. */
+#background .background-panel,
+#selected .selected-panel,
+#exploration .career-card,
+#future .future-card {
+  transition: transform .28s cubic-bezier(.2,.8,.2,1),
+              box-shadow .28s ease,
+              border-color .28s ease,
+              background-color .28s ease;
+  will-change: transform;
+}
+@media (hover:hover) and (pointer:fine) {
+  #background .background-panel:hover,
+  #selected .selected-panel:hover,
+  #exploration .career-card:hover,
+  #future .future-card:hover {
+    transform: translateY(-8px) scale(1.012);
+    border-color: rgba(157,140,255,.78) !important;
+    box-shadow: 0 22px 55px rgba(0,0,0,.38),
+                0 0 26px rgba(157,140,255,.18),
+                0 0 38px rgba(105,217,208,.07) !important;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  #background .background-panel,
+  #selected .selected-panel,
+  #exploration .career-card,
+  #future .future-card { transition:none !important; }
+}
