@@ -38,3 +38,9 @@ The profile card uses `assets/adam-profile.webp`. The contact section includes a
 
 ## Career pathway section
 The career exploration section now presents Software Engineering, Artificial Intelligence & Machine Learning, and UI/UX & Product Development. Each card covers responsibilities, technical skills, professional skills, qualifications, industries and career progression. All three cards use the same border treatment.
+
+## Navigation update
+The top navigation contains exactly five links: Career Exploration, Skills, Plan, Evidence and Reflection. About, My Direction and Future have been removed from the navigation bar.
+
+## Header branding
+The top-left brand now displays matric number `083038` inside the purple mark and `ADAM ADREEY` beside it.
