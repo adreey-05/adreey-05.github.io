@@ -61,3 +61,5 @@ The About, My Direction and Future sections have been removed from the page. The
 - Reduced the desktop hero heading size and tightened spacing so the introduction and Explore button are more visible.
 - Vertically centred the profile card alongside the hero text rather than pinning it near the top.
 - Increased shooting-star frequency and visibility in the existing animated galaxy canvas.
+
+- Removed the homepage Explore Portfolio / Discover my career interests links, the three portfolio statistics, and any scroll prompt.

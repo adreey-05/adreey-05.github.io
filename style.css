@@ -224,3 +224,13 @@ body:before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
   color: #21163d !important;
   box-shadow: 0 0 18px rgba(167, 139, 250, .24) !important;
 }
+
+
+/* Hero cleanup: remove the CTA row, statistics and scroll prompt. */
+.hero-actions,
+.hero-meta,
+.scroll-cue,
+.scroll-hint,
+.scroll-indicator {
+  display: none !important;
+}
