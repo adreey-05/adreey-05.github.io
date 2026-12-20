@@ -35,3 +35,8 @@ Selected pathway: **Software Engineer**, with a focus on secure application deve
 
 ## Evidence assets
 The Evidence section includes BusGo project screenshots, G-Halal Touch dashboard and Laravel Blade/PHP coding screenshots, and the Microsoft Excel Workshop certificate (PDF and preview). Keep the `assets/` folder alongside `index.html` when publishing to GitHub Pages.
+
+
+## Evidence section update
+- Added SmartBus mobile bus booking app evidence (Flutter/Dart code and emulator login interface).
+- Existing evidence includes BusGo (CodeIgniter 4), G-Halal Touch (Laravel), and the Microsoft Excel Workshop certificate.
