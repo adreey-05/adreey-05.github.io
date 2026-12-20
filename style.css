@@ -582,3 +582,124 @@ main > section:nth-of-type(even)::after {
     opacity: .24;
   }
 }
+
+
+/* ===== Rubric-aligned eight-section structure ===== */
+.rubric-section {
+  max-width: none !important;
+  background:
+    radial-gradient(ellipse at 80% 18%, rgba(113,82,190,.13), transparent 40%),
+    radial-gradient(ellipse at 12% 82%, rgba(54,151,157,.07), transparent 38%),
+    rgba(9,12,21,.91) !important;
+  color: #eef1f7 !important;
+  border-top: 1px solid rgba(160,145,230,.10);
+}
+.rubric-section > .section-heading,
+.rubric-section > .background-grid,
+.rubric-section > .career-direction-panel,
+.rubric-section > .selection-status,
+.rubric-section > .selection-grid,
+.rubric-section > .selection-note,
+.rubric-section > .future-grid,
+.rubric-section > .future-note,
+.rubric-section > .table-wrap,
+.rubric-section > .section-footnote,
+.rubric-section > .timeline,
+.rubric-section > .reflection-panel,
+.rubric-section > .evidence-grid,
+.rubric-section > .references-box {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.rubric-section .section-heading h2 { color: #f3f4fa; }
+.rubric-section .muted-heading { color: #aaa2c8; }
+.rubric-section .section-intro { color: #aeb8c8; }
+.rubric-section .eyebrow, .rubric-section .tiny-label { color: #b5a4ff; }
+.background-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:18px; }
+.background-side { display:grid; gap:18px; }
+.background-panel {
+  background:linear-gradient(145deg,rgba(25,34,51,.97),rgba(14,21,34,.98));
+  border:1px solid rgba(167,139,250,.34);
+  border-left:3px solid #c45adf;
+  border-radius:12px;
+  padding:27px;
+  box-shadow:0 16px 42px rgba(0,0,0,.22);
+}
+.background-panel h3 { font:600 22px 'Space Grotesk'; margin:12px 0; color:#f4f5fb; }
+.background-panel p { color:#c0c8d4; font-size:13px; margin:9px 0; }
+.background-panel p strong { color:#f4f5fb; }
+.background-panel .muted-copy { color:#929eae; font-size:11px; }
+.background-main { min-height:100%; }
+.career-direction-panel { margin-top:18px !important; }
+.rubric-section .tag-list span { background:rgba(167,139,250,.13); color:#c5b8ff; border:1px solid rgba(167,139,250,.2); }
+.selection-status {
+  display:grid; grid-template-columns:62px 1fr; gap:18px; align-items:start;
+  padding:26px; border:1px solid rgba(167,139,250,.45); border-radius:12px;
+  background:linear-gradient(145deg,rgba(35,29,58,.85),rgba(17,23,37,.96));
+  margin-bottom:18px !important;
+}
+.selection-icon { font-size:38px; color:#c5a5ff; }
+.selection-status h3 { font:600 23px 'Space Grotesk'; margin:5px 0; color:#fff; }
+.selection-status p { color:#bac3d1; font-size:12px; margin:0; }
+.selection-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; }
+.selection-card {
+  background:linear-gradient(145deg,rgba(25,34,51,.97),rgba(14,21,34,.98));
+  border:1px solid rgba(167,139,250,.30); border-radius:10px; padding:22px;
+}
+.selection-card h3 { font:600 17px 'Space Grotesk'; color:#f5f5fb; margin:12px 0 8px; }
+.selection-card p { font-size:11px; color:#b8c2d0; margin:0; }
+.selection-card strong { color:#c6b7ff; }
+.selection-note,.future-note {
+  background:rgba(167,139,250,.09) !important; border:1px solid rgba(167,139,250,.22);
+  border-radius:9px; color:#c7cede !important; padding:17px 20px; margin-top:18px !important;
+  font-size:11px;
+}
+.rubric-section .future-grid { grid-template-columns:repeat(2,1fr); }
+.rubric-section .future-card {
+  background:linear-gradient(145deg,rgba(25,34,51,.97),rgba(14,21,34,.98)) !important;
+  border:1px solid rgba(167,139,250,.30) !important; color:#eef1f7 !important;
+}
+.rubric-section .future-card h3 { color:#f4f5fb !important; }
+.rubric-section .future-card p { color:#b8c2d0 !important; }
+.rubric-section .impact { border-top-color:rgba(220,225,240,.15); }
+.rubric-section .impact span { color:#b5a4ff; }
+.rubric-section .impact b { color:#d4dae4; }
+#skills .section-footnote { color:#9ba7b7 !important; }
+#plan .timeline-card { background:linear-gradient(145deg,rgba(25,34,51,.98),rgba(14,21,34,.99)) !important; border-color:rgba(167,139,250,.34) !important; }
+#plan .timeline-card h3 { color:#f4f5fb !important; }
+#plan .timeline-card p,#plan .timeline-proof { color:#b8c1cf !important; }
+#plan .timeline-proof { border-top-color:rgba(210,220,238,.16) !important; }
+#plan .timeline-proof b,#plan .time-label,#plan .timeline-time { color:#b9a9ff !important; }
+#reflection .reflection-panel { background:linear-gradient(135deg,#171f2c,#111720); }
+.reflection-prompts > div { display:grid; grid-template-columns:32px 1fr; gap:10px; border-bottom:1px solid rgba(220,225,240,.13); padding:8px 0; }
+.reflection-prompts > div > span { font:600 11px 'Space Grotesk'; color:#b5a4ff; padding-top:2px; }
+.reflection-prompts p { margin:0; }
+.reflection-prompts strong { color:#f1f3f8; }
+#evidence .evidence-card,#evidence .references-box {
+  background:linear-gradient(145deg,rgba(25,34,51,.98),rgba(14,21,34,.99)) !important;
+  border:1px solid rgba(167,139,250,.34) !important; color:#edf0f7 !important;
+}
+#evidence .evidence-card h3,#evidence .references-box h3 { color:#f4f5fb !important; opacity:1; }
+#evidence .evidence-card p,#evidence .references-box p,#evidence .references-box li { color:#b8c1cf !important; opacity:1; }
+#evidence .evidence-status { color:#b9a9ff !important; }
+#evidence .evidence-link { display:inline-block; margin-top:6px; }
+#evidence .references-box a { color:#c4b4ff; text-decoration:underline; overflow-wrap:anywhere; }
+#evidence .references-note { font-size:10px; color:#929eae !important; }
+@media(max-width:1100px) {
+  .site-header { padding-left:3vw; padding-right:3vw; }
+  .nav-links { gap:10px; }
+  .nav-links a { font-size:10px; }
+}
+@media(max-width:900px) {
+  .site-header { height:auto; min-height:76px; flex-wrap:wrap; }
+  .nav-links { max-width:62vw; flex-wrap:wrap; justify-content:center; gap:7px 12px; }
+  .nav-links a { font-size:10px; }
+  .background-grid { grid-template-columns:1fr; }
+}
+@media(max-width:760px) {
+  .site-header { height:76px; }
+  .nav-links { max-width:none; }
+  .selection-grid,.rubric-section .future-grid { grid-template-columns:1fr; }
+  .selection-status { grid-template-columns:1fr; }
+}
